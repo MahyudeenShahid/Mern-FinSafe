@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Theme variables for quick color tweaks */
+:root{
+	--brand-500: #0ea5e9; /* sky-500 */
+	--brand-600: #0284c7; /* sky-600 */
+}
+
+/* Tiny card component default */
+.card { background: #ffffff; border-radius: 1rem; box-shadow: 0 8px 20px rgba(2,6,23,0.06); padding: 1rem }
+
+/* Ripple effect for buttons */
+.ripple { position: relative; overflow: hidden; }
+.ripple:after { content: ''; position: absolute; border-radius: 50%; transform: scale(0); opacity: 0.6; background: rgba(255,255,255,0.35); transition: transform 0.5s, opacity 0.8s; }
+.ripple:active:after { transform: scale(4); opacity: 0; transition: 0s; }
+
+/* Hover reveal helper */
+.hover-reveal { position: relative; }
+.hover-reveal .reveal { opacity: 0; transform: translateY(6px); transition: all .18s ease; }
+.hover-reveal:hover .reveal { opacity: 1; transform: translateY(0); }
+
+/* Small responsive helpers kept for landing visuals */
+@media (max-width: 900px) {
+	.hero-title { font-size: 1.875rem }
+}
+
