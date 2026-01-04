@@ -25,7 +25,7 @@ Using MongoDB Atlas
 
 Example:
 ```text
-MONGO_URI=mongodb+srv://myUser:myPassword@cluster0.abcd123.mongodb.net/fin?retryWrites=true&w=majority
+MONGO_URI=mongodb
 JWT_SECRET=verysecret
 PORT=4000
 ```
